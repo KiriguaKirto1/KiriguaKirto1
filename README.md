@@ -1,16 +1,17 @@
-## Hi there 👋
+# Gustavo Chapaval Alves
 
-<!--
-**KiriguaKirto1/KiriguaKirto1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de desenvolvimento de software
 
-Here are some ideas to get you started:
+Crio projetos para praticar desenvolvimento web, programação e banco de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+- [RestoStock](https://github.com/KiriguaKirto1/gestao-restaurante-estoque) — protótipo web para gestão de estoque e operações de restaurante.
+- [Calendário da Copa 2026](https://github.com/KiriguaKirto1/Calendario-Copa) — aplicação em Python para consultar jogos, datas, grupos e estádios.
+- [Códigos SQL para Supabase](https://github.com/KiriguaKirto1/Codigos-Supabase) — exercícios de PostgreSQL, relacionamentos e consultas.
+- [Quiz com JavaScript](https://github.com/KiriguaKirto1/Quiz-com-Js) — quiz interativo feito com HTML, CSS e JavaScript.
+- [Galeria do espaço](https://github.com/KiriguaKirto1/Projeto-Front-End) — projeto de galeria desenvolvido com HTML e CSS.
+
+## Tecnologias
+
+HTML · CSS · JavaScript · Python · SQL · Kotlin
